@@ -150154,13 +150154,11 @@ h=A.c_(i,2)
 if(h==null)h=0
 e=r.gnG()
 if(e==null)e=0
-f=A.a([new A.zP(2,"\u0627\u0644\u0639\u0645\u064a\u0644",c),B.al2,new A.zP(3,"\u0627\u0644\u0633\u0639\u0631 \u0648\u0627\u0644\u062e\u0635\u0645",c),new A.aco(q,l,c),new A.zP(4,"\u0645\u0644\u062e\u0635 \u0627\u0644\u0628\u064a\u0639\u0629",c),new A.acs(o,h,e,r.gdI(),c)],f)
+f=A.a([new A.zP(2,"\u0627\u0644\u0639\u0645\u064a\u0644",c),B.al2,new A.zP(3,"\u0627\u0644\u0633\u0639\u0631 \u0648\u0627\u0644\u062e\u0635\u0645",c),new A.aco(q,l,c),new A.zP(4,"\u0627\u0644\u062f\u0641\u0639 \u0648\u0627\u0644\u0645\u062f\u064a\u0648\u0646\u064a\u0629",c),B.al3,new A.zP(5,"\u0645\u0644\u062e\u0635 \u0627\u0644\u0628\u064a\u0639\u0629",c),new A.acs(o,h,e,r.gdI(),c)],f)
 if(n!=null){q=r.gdI()-n.gdI()<0?"\u2212":"+"
 f.push(new A.U(B.rT,A.q("\u0627\u0644\u0631\u0628\u062d \u0627\u0644\u062a\u0642\u062f\u064a\u0631\u064a \u0645\u0646 \u0627\u0644\u0633\u062c\u0644\u0627\u062a: "+(q+A.p(m.$1(Math.abs(r.gdI()-n.gdI())))),c,c,c,c,B.k0,c,c,c),c))}f.push(B.H)
 q=A.c_(i,2)
 f.push(new A.acr(p,o,q==null?0:q,r,n,c))
-f.push(new A.zP(5,"\u0627\u0644\u062f\u0641\u0639 \u0648\u0627\u0644\u0645\u062f\u064a\u0648\u0646\u064a\u0629",c))
-f.push(B.al3)
 g.push(new A.fr(b,A.rs(A.L(f,B.r,B.e,B.f,0,B.k),j),c))
 return A.el(A.L(g,B.r,B.e,B.f,0,B.k),c,B.N,B.at,c,c,B.z)}}
 A.bvR.prototype={
